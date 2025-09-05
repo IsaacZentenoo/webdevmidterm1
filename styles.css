@@ -1,0 +1,94 @@
+:root {
+  --font: "Poppins", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font);
+  background-color: #FAFAFA;
+  color:#4c4e61;
+  margin: 0;
+  width: 1400px;
+}
+
+.title h1 {
+  padding: 30px;
+  font-weight: 200;
+  color: #4C4E61;
+  text-align: center;
+}
+
+.title span {
+  font-weight: 600;
+  color: #4C4E61;
+  text-align: center;
+}
+
+.artificial-int {
+  margin-top: 1rem;
+  color: #A3A5AE;
+  font-size: 15px;
+  max-width: 600px;
+  line-height: 1.6;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
+.team-builder, .supervisor, .karma, .calculator {
+  padding: 20px;
+  background: white;
+  color: black;
+  border-radius: 5px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  border-top-width: 5px;
+  border-top-style: solid;
+  position: absolute;
+}
+.team-builder p, .supervisor p , .karma p, .calculator p{
+    color:#A3A5AE;
+}
+.team-builder h2, .supervisor h2 , .karma h2, .calculator h2{
+    color:#4C4E61;
+}
+.team-builder {
+  width: 350px;
+  height: 300px;
+  top: 300px;
+  left: 520px;
+  border-top-color: #EA5353;
+}
+
+.supervisor {
+  width: 400px;
+  height: 300px;
+  top: 450px;
+  left: 100px;
+  border-top-color: #45D3D3;
+}
+
+.karma {
+  width: 350px;
+  height: 300px;
+  top: 650px;
+  left: 520px;
+  border-top-color: #FCAF4A;
+}
+
+.calculator {
+  width: 400px;
+  height: 300px;
+  top: 450px;
+  left: 900px;
+  border-top-color: #549EF2;
+}
+
+.img {
+  width: 50px;
+}
+
+
+
